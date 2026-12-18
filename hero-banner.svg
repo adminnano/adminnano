@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="286" viewBox="0 0 900 286" role="img" aria-label="Security Researcher profile banner">
+  <style>
+    text{font-family:'Courier New',Consolas,monospace;}
+    .lt{fill:#f4f1e6}.dm{fill:#a8b4c2}.ft{fill:#6b7a8c}
+    .am{fill:#f59e0b}.gd{fill:#fbbf24}.gn{fill:#34d399}.rd{fill:#ef4444}.wt{fill:#e2e8f0}
+    @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+    @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+    @keyframes sweep{0%{transform:translateY(-40px)}100%{transform:translateY(300px)}}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.2}}
+    @keyframes popin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes blinksoft{0%,45%,100%{opacity:1}55%,90%{opacity:.35}}
+    .cur{animation:blink 1.1s steps(1) infinite}
+    .fl{animation:floaty 3.8s ease-in-out infinite}
+    .rv{opacity:0;animation:popin .35s ease-out forwards}
+  </style>
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#141c26" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="sweepg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <g id="ic-shield" shape-rendering="crispEdges">
+      <rect x="4" y="1" width="8" height="1"/>
+      <rect x="3" y="2" width="1" height="6"/><rect x="12" y="2" width="1" height="6"/>
+      <rect x="4" y="8" width="1" height="2"/><rect x="11" y="8" width="1" height="2"/>
+      <rect x="5" y="10" width="1" height="2"/><rect x="10" y="10" width="1" height="2"/>
+      <rect x="6" y="12" width="1" height="1"/><rect x="9" y="12" width="1" height="1"/>
+      <rect x="7" y="13" width="2" height="1"/>
+      <rect x="7" y="4" width="2" height="4"/><rect x="7" y="9" width="2" height="2"/>
+    </g>
+    <g id="ic-bug" shape-rendering="crispEdges">
+      <rect x="4" y="1" width="1" height="2"/><rect x="11" y="1" width="1" height="2"/>
+      <rect x="5" y="3" width="6" height="2"/>
+      <rect x="5" y="5" width="6" height="7"/><rect x="4" y="6" width="8" height="5"/>
+      <rect x="7" y="5" width="2" height="2"/>
+      <rect x="2" y="6" width="2" height="1"/><rect x="2" y="9" width="2" height="1"/>
+      <rect x="12" y="6" width="2" height="1"/><rect x="12" y="9" width="2" height="1"/>
+      <rect x="5" y="12" width="1" height="2"/><rect x="7" y="12" width="1" height="2"/>
+      <rect x="10" y="12" width="1" height="2"/>
+    </g>
+    <g id="ic-key" shape-rendering="crispEdges">
+      <rect x="1" y="4" width="5" height="1"/><rect x="1" y="9" width="5" height="1"/>
+      <rect x="1" y="4" width="1" height="6"/><rect x="5" y="4" width="1" height="6"/>
+      <rect x="6" y="6" width="9" height="2"/>
+      <rect x="11" y="8" width="1" height="3"/><rect x="13" y="8" width="1" height="3"/>
+    </g>
+  </defs>
+
+  <!-- background -->
+  <rect width="900" height="286" fill="#0e1218"/>
+  <rect width="900" height="286" fill="url(#grid)" opacity="0.55"/>
+
+  <!-- top console header -->
+  <rect width="900" height="40" fill="#131a24"/>
+  <rect y="39" width="900" height="2" fill="#26313f"/>
+  <text x="28" y="26" font-size="13"><tspan class="gn">research@sec</tspan><tspan class="ft">:~/profile</tspan><tspan class="am"> $ </tspan><tspan class="lt">whoami</tspan></text>
+  <rect x="244" y="14" width="8" height="14" class="gn cur"/>
+  <g class="fl"><use href="#ic-shield" transform="translate(668,4) scale(2)" fill="#34d399"/></g>
+  <g class="fl" style="animation-delay:.6s"><use href="#ic-bug" transform="translate(716,4) scale(2)" fill="#f59e0b"/></g>
+  <g class="fl" style="animation-delay:1.2s"><use href="#ic-key" transform="translate(764,4) scale(2)" fill="#fbbf24"/></g>
+  <circle cx="830" cy="21" r="3.5" fill="#34d399" style="animation:pulse 1.6s ease-in-out infinite"/>
+  <text x="840" y="25" font-size="11" class="gn">ACTIVE</text>
+
+  <!-- left identity block -->
+  <rect x="36" y="66" width="236" height="24" rx="3" fill="none" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="46" y="83" font-size="12" class="am" letter-spacing="3">[ SECURITY RESEARCH ]</text>
+
+  <text x="34" y="140" font-size="46" font-weight="bold" class="lt">SECURITY</text>
+  <text x="34" y="190" font-size="46" font-weight="bold" class="am">RESEARCHER</text>
+  <rect x="322" y="158" width="16" height="30" class="am cur"/>
+
+  <text x="36" y="222" font-size="15" class="dm">安全研究员 · 源码审计 / 访问控制 / 漏洞挖掘</text>
+  <text x="36" y="254" font-size="12" class="ft"><tspan class="dm">Go · Java · Python · C</tspan><tspan>   |   </tspan><tspan>Web Security · Code Audit · Vuln Research</tspan></text>
+
+  <!-- right terminal card -->
+  <g transform="translate(540,58)">
+    <rect x="6" y="6" width="330" height="196" fill="#06090e"/>
+    <rect width="330" height="196" fill="#111823" stroke="#2a3648" stroke-width="2"/>
+    <rect width="330" height="30" fill="#171f2b"/>
+    <rect y="29" width="330" height="1" fill="#26313f"/>
+    <rect x="12" y="12" width="6" height="6" fill="#f59e0b"/>
+    <rect x="24" y="12" width="6" height="6" fill="#34d399"/>
+    <rect x="36" y="12" width="6" height="6" fill="#ef4444"/>
+    <text x="56" y="20" font-size="11" class="ft">~/audit/main.go — 3 findings</text>
+    <text x="16" y="52" font-size="12.5" class="rv" style="animation-delay:.2s"><tspan class="ft">01</tspan><tspan class="am"> func</tspan><tspan class="lt"> AuditChain(req) </tspan><tspan class="dm">error {</tspan></text>
+    <text x="16" y="72" font-size="12.5" class="rv" style="animation-delay:.5s"><tspan class="ft">02</tspan><tspan class="dm">   tok := </tspan><tspan class="gn">parseJWT</tspan><tspan class="dm">(req)</tspan></text>
+    <text x="16" y="92" font-size="12.5" class="rv" style="animation-delay:.8s"><tspan class="ft">03</tspan><tspan class="dm">   </tspan><tspan class="am">if</tspan><tspan class="dm"> tok.Alg == </tspan><tspan class="gn">"none"</tspan><tspan class="dm"> {</tspan></text>
+    <text x="16" y="112" font-size="12.5" class="rv" style="animation-delay:1.1s"><tspan class="ft">04</tspan><tspan class="rd">     return ERR_ALG_DOWNGRADE</tspan></text>
+    <text x="16" y="132" font-size="12.5" class="rv" style="animation-delay:1.4s"><tspan class="ft">05</tspan><tspan class="dm">   }</tspan></text>
+    <text x="16" y="152" font-size="12.5" class="rv" style="animation-delay:1.7s"><tspan class="ft">06</tspan><tspan class="dm"> }</tspan></text>
+    <g class="rv" style="animation-delay:2.1s;animation-duration:.4s">
+      <rect x="16" y="160" width="250" height="26" fill="#2a1215" stroke="#ef4444" stroke-width="1.5"/>
+      <text x="28" y="177" font-size="11.5" class="rd" style="animation:blinksoft 1.6s ease 2.6s 2">▸ CVE-XXXX-XXXXX · REPRODUCED</text>
+    </g>
+  </g>
+
+  <!-- scan sweep -->
+  <rect x="0" y="0" width="900" height="40" fill="url(#sweepg)" style="animation:sweep 7s linear infinite"/>
+
+  <!-- bottom tri-strip -->
+  <rect x="0" y="282" width="300" height="4" fill="#f59e0b" opacity="0.85"/>
+  <rect x="300" y="282" width="300" height="4" fill="#22c55e" opacity="0.85"/>
+  <rect x="600" y="282" width="300" height="4" fill="#ef4444" opacity="0.85"/>
+</svg>
