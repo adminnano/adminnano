@@ -99,9 +99,9 @@
   <g class="tw" style="animation-delay:.9s"><rect x="744" y="188" width="3" height="3" fill="#fbbf24"/></g>
   <use href="#ic-shield3" transform="translate(790,136) scale(4)" fill="#223042" opacity="0.55"/>
 
-  <text x="36" y="146" font-size="13" class="gn" font-weight="bold">▍PRIVACY &amp; DISCLOSURE</text>
-  <text x="36" y="170" font-size="12" class="dm">仅授权测试 · 负责任披露 · 公开资料不含公司 / 真实姓名 / 邮箱</text>
-  <text x="36" y="192" font-size="11.5" class="ft">contact via GitHub issues first — PGP on request</text>
+  <text x="36" y="146" font-size="13" class="gn" font-weight="bold">▍MOTTO</text>
+  <text x="36" y="172" font-size="15" class="lt" font-weight="bold">Talk is cheap. Show me the PoC.</text>
+  <text x="36" y="196" font-size="12" class="dm">少说话 · 多挖洞 · 想聊的走 issue</text>
   <text x="852" y="210" font-size="12.5" class="gd" text-anchor="end">EOF</text>
   <rect x="858" y="199" width="9" height="13" class="gd cur"/>
 
