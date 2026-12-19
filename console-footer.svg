@@ -90,6 +90,7 @@
   <!-- dark ops footer zone -->
   <rect y="104" width="900" height="124" fill="#0a0d16"/>
   <rect y="102" width="900" height="2" fill="#26313f"/>
+  <text x="450" y="168" font-size="14" letter-spacing="2" text-anchor="middle"><tspan class="gn">▍</tspan><tspan class="dm"> GROW IN SILENCE · STUDY SECURITY IN DEPTH</tspan></text>
   <g class="tw"><rect x="60" y="126" width="3" height="3" fill="#fbbf24"/></g>
   <g class="tw" style="animation-delay:.5s"><rect x="214" y="132" width="3" height="3" fill="#e2e8f0"/></g>
   <g class="tw" style="animation-delay:1s"><rect x="352" y="120" width="3" height="3" fill="#fbbf24"/></g>
